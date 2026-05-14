@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світ Подорожей</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #dbeafe, #f0f9ff);
+            color:#222;
+        }
+
+        header{
+            background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            background-size:cover;
+            background-position:center;
+            color:white;
+            text-align:center;
+            padding:70px 20px;
+        }
+
+        header h1{
+            font-size:48px;
+            margin-bottom:10px;
+        }
+
+        nav{
+            background:#2563eb;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:yellow;
+        }
+
+        section{
+            padding:40px;
+            margin:20px;
+            background:lightblue;
+            border-radius:15px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#2563eb;
+        }
+
+        .gallery{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .gallery img{
+            width:300px;
+            height:200px;
+            object-fit:cover;
+            border-radius:10px;
+            transition:0.4s;
+        }
+
+        .gallery img:hover{
+            transform:scale(1.05);
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        th, td{
+            border:1px solid #ccc;
+            padding:12px;
+            text-align:center;
+        }
+
+        th{
+            background:#2563eb;
+            color:white;
+        }
+
+        ul{
+            background:#f3f4f6;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+            max-width:500px;
+        }
+
+        input, textarea{
+            margin-bottom:15px;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+        }
+
+        button{
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:12px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#1e40af;
+        }
+
+        iframe{
+            width:100%;
+            max-width:700px;
+            height:400px;
+            border-radius:15px;
+        }
+
+        footer{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        .top-btn{
+            position:fixed;
+            right:20px;
+            bottom:20px;
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:12px 15px;
+            border-radius:50%;
+            cursor:pointer;
+            font-size:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header id="home">
+    <h1>Світ Подорожей</h1>
+    <p>Відкрий найкращі місця світу разом з нами!</p>
+</header>
+
+<nav>
+    <a href="#home">Головна</a>
+    <a href="#about">Про сайт</a>
+    <a href="#places">Місця</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#video">Відео</a>
+    <a href="#contact">Контакти</a>
+</nav>
+
+<section id="about">
+
+    <h2>Про сайт</h2>
+
+    <p>
+        Цей сайт створений для любителів подорожей. 
+        Тут ви знайдете красиві місця, цікаві факти, фото, відео та корисну інформацію.
+    </p>
+
+    <h3>Чому варто подорожувати?</h3>
+
+    <ul>
+        <li>Нові враження та емоції</li>
+        <li>Знайомство з різними культурами</li>
+        <li>Відпочинок від повсякденності</li>
+        <li>Красиві фотографії та спогади</li>
+    </ul>
+
+</section>
+
+<section id="places">
+
+    <h2>Популярні місця для подорожей</h2>
+
+    <table>
+
+        <tr>
+            <th>Країна</th>
+            <th>Місто</th>
+            <th>Тип відпочинку</th>
+        </tr>
+
+        <tr>
+            <td>Франція</td>
+            <td>Париж</td>
+            <td>Романтичний</td>
+        </tr>
+
+        <tr>
+            <td>Італія</td>
+            <td>Рим</td>
+            <td>Екскурсії</td>
+        </tr>
+
+        <tr>
+            <td>Україна</td>
+            <td>Карпати</td>
+            <td>Гори та природа</td>
+        </tr>
+
+        <tr>
+            <td>Японія</td>
+            <td>Токіо</td>
+            <td>Сучасна культура</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section id="gallery">
+
+    <h2>Фотогалерея</h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Гори">
+
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Пляж">
+
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d" alt="Місто">
+
+    </div>
+
+</section>
+
+<section id="video">
+
+    <h2>Відео про подорожі</h2>
+
+    <iframe 
+        src="https://www.youtube.com/embed/Scxs7L0vhZ4"
+        title="Travel Video"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
+<section>
+
+    <h2>Інтерактивність</h2>
+
+    <p>Натисни кнопку нижче:</p>
+
+    <button onclick="showMessage()">Натисни мене</button>
+
+</section>
+
+<section id="contact">
+
+    <h2>Форма зворотного зв'язку</h2>
+
+    <form>
+
+        <input type="text" placeholder="Ваше ім'я" required>
+
+        <input type="email" placeholder="Ваш Email" required>
+
+        <textarea rows="5" placeholder="Ваше повідомлення"></textarea>
+
+        <button type="submit">Надіслати</button>
+
+    </form>
+
+    <br>
+
+    <h3>Наші соціальні мережі</h3>
+
+    <a href="https://instagram.com" target="_blank">Instagram</a>
+    |
+    <a href="https://youtube.com" target="_blank">YouTube</a>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Світ Подорожей | Навчальний HTML/CSS/JS проект</p>
+
+</footer>
+
+<button class="top-btn" onclick="scrollToTop()">↑</button>
+
+<script>
+
+    function showMessage(){
+        alert("Дякуємо за перегляд сайту про подорожі!");
+    }
+
+    function scrollToTop(){
+        window.scrollTo({
+            top:0,
+            behavior:'smooth'
+        });
+    }
+
+</script>
+
+</body>
+</html>
